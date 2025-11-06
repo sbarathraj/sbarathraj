@@ -1,86 +1,24 @@
-# 👋 Hi, I'm Barathraj S  
+# Hi there 👋 It's me Barathraj S
 
-🚀 **Software Engineer | Java Full Stack Developer | Problem Solver**
+Software Developer @ KUWY TECHNOLOGY SERVICE PRIVATE LIMITED
+<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
+- 🔭 Here's my [portfolio](https://barathraj.web.app/)                                                 
+- 🌱 I'm currently working on microservices architecture and AI integration
+- Engineering at [<img src="https://www.kuwy.in/static/media/kuwy-logo.7a8e8c8e.svg" height="24">](https://www.kuwy.in/),
+- B.Tech in Information Technology from Sri Manakula Vinayagar Engineering College
+- ⚡ Fun fact: I developed a Bus App during my college days.
+- Social Presence
+<br /> [<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/sbarathraj) <br /> [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/sbarathraj) <br/> [<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" />](https://leetcode.com/BarathrajS) <br/> [<img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />](https://auth.geeksforgeeks.org/user/jcibarathraj)
 
-I’m a results-driven Software Engineer with experience in building **scalable backend systems**, **RESTful APIs**, and **interactive front-end interfaces**.  
-Currently, I’m part of **Kuwy Technology Services**, where I design and optimize end-to-end solutions for the financial and automotive sectors.
+### I code in
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/javascript.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/css3.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/bootstrap.png" />
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/tailwindcss.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/react-native.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/angular.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/nodejs.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/spring-logo.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/mysql-logo.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/mongodb.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/firebase.png"/>
 
----
+### IDE and Tools I Use
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/intellij-idea.png"/> <img height="50" width="50" src="https://img.icons8.com/officel/480/null/java-eclipse.png"/> <img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/gradle.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/apache-maven.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/postman.png"/> <img height="50" src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/> <img height="50" src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white"/> <img height="50" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
 
-## 🧠 About Me
+![Barathraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=sbarathraj&theme=dark&show_icons=true&&hide=issues,contribs)
 
-- 💻 Working as a **Software Developer at Kuwy Technology**
-- 🔧 Skilled in **Java, Spring Boot, MySQL, AngularJS, Bootstrap 5**, and **REST APIs**
-- ☁️ Experience with **AWS (ALB)**, **Azure**, and **microservices architecture**
-- 🧩 Passionate about **clean code**, **system design**, and **real-world scalability**
-- 📈 Strong foundation in **Data Structures & Algorithms**
-- 🧠 Continuously learning **React, Tailwind CSS, and cloud-native microservices**
+[![Leetcode Stats](https://leetcard.jacoblin.cool/BarathrajS?ext=contest&theme=dark)](https://leetcode.com/BarathrajS)
 
----
-
-## 🛠️ Tech Stack
-
-**Languages:**  
-`Java` | `JavaScript` | `Python` | `SQL` | `HTML` | `CSS`
-
-**Frameworks & Libraries:**  
-`Spring Boot` | `Spring` | `Hibernate` | `REST APIs` | `React.js` | `AngularJS` | `Bootstrap 5` | `Tailwind CSS`
-
-**Databases & Architecture:**  
-`MySQL` | `MongoDB` | `PostgreSQL` | `Microservices`
-
-**Tools & Platforms:**  
-`Eclipse` | `IntelliJ` | `Maven` | `Gradle` | `Postman` | `GitHub Actions` | `Firebase`
-
-**Cloud & DevOps:**  
-`AWS (ALB, EC2, S3)` | `Azure`
-
----
-
-## 💼 Professional Experience
-
-### **Software Developer – Kuwy Technology Services (Jun 2024 – Present)**
-- Built **microservices** for Lender and Vehicle systems using **Spring Boot**
-- Developed **REST APIs** supporting `.xlsx`, `.csv`, and `.xls` exports with **Apache POI**
-- Integrated **Aadhar, PAN, and Vehicle APIs** for secure data validation
-- Improved backend performance by **30%** with caching and circuit-breaker logic
-- Upgraded UI to **Bootstrap 5**, implemented **AngularJS** dashboards and validation modals
-- Deployed on **AWS** using **Application Load Balancer (ALB)** and auto-scaling
-
----
-
-## 🌟 Featured Projects
-
-### 🔹 [BarathAI Chat Platform](https://barathai.web.app)
-**Tech Stack:** React | Tailwind CSS | Supabase | PostgreSQL | REST API  
-- Built a **real-time chat platform** using **WebSockets (STOMP)**  
-- Integrated **OpenAI GPT-4 API** for context-aware messaging  
-- Implemented **JWT authentication** and **PostgreSQL analytics schema**
-
----
-
-### 🔹 [AI English Tutor (Voice Tutor)](https://github.com/sabarathraj/voice-tutor-supernova-ai.git)
-**Tech Stack:** React | Supabase | PostgreSQL | Web Speech API  
-- Created an AI-based voice tutor using **SpeechRecognition** and **SpeechSynthesis (SSML)**  
-- Enabled **offline conversations** with **IndexedDB** and **stored procedures** for user progress tracking
-
----
-
-## 🏆 Achievements
-- Developed a **Bus App** during college as an App Developer  
-- Consistently improved backend response times by up to **30%**  
-- Active on **LeetCode**, solving complex algorithmic challenges  
-- Contributed to open-source and personal SaaS projects  
-
----
-
-## 📫 Connect With Me
-
-- 🌐 **Portfolio:** [barathraj.web.app](https://barathraj.web.app)  
-- 💼 **LinkedIn:** [linkedin.com/in/sbarathraj](https://www.linkedin.com/in/sbarathraj/)  
-- 💻 **GitHub:** [github.com/sbarathraj](https://github.com/sbarathraj)  
-- ✉️ **Email:** [jcibarathraj@gmail.com](mailto:jcibarathraj@gmail.com)
-
----
-
-⭐️ *"Code should not only work — it should teach, scale, and inspire."*
+[![Barathraj's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sbarathraj&bg_color=000000&color=ffffff&line=51f565&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
