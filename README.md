@@ -4,7 +4,7 @@ Software Developer @ KUWY TECHNOLOGY SERVICE PRIVATE LIMITED
 <img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
 - 🔭 Here's my [portfolio](https://barathraj.web.app/)                                                 
 - 🌱 I'm currently working on microservices architecture and AI integration
-- Engineering at [<img src="https://www.kuwy.in/static/media/kuwy-logo.7a8e8c8e.svg" height="24">](https://www.kuwy.in/),
+- Engineering at [<img src="https://www.kuwy.in/img/kuwy-logo.svg" height="24">](https://www.kuwy.in/),
 - B.Tech in Information Technology from Sri Manakula Vinayagar Engineering College
 - ⚡ Fun fact: I developed a Bus App during my college days.
 - Social Presence
