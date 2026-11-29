@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="260">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0c1222"/>
+      <stop offset="100%" stop-color="#080d1a"/>
+    </linearGradient>
+
+    <!-- Text Name Gradient -->
+    <linearGradient id="nameGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#60a5fa"/>
+      <stop offset="80%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <!-- Accent Border Gradient -->
+    <linearGradient id="borderGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <style>
+    .glow-cyan { fill: #0284c7; filter: blur(45px); opacity: 0.35; }
+    .glow-purple { fill: #7c3aed; filter: blur(55px); opacity: 0.3; }
+    .glow-pink { fill: #db2777; filter: blur(50px); opacity: 0.25; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    
+    @keyframes pulse {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.35; }
+    }
+    .status-dot {
+      animation: pulse 2.2s infinite ease-in-out;
+    }
+  </style>
+
+  <!-- Base Card -->
+  <rect width="900" height="260" rx="16" fill="url(#bgGradient)"/>
+  <rect width="900" height="260" rx="16" fill="url(#grid)"/>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="80" cy="50" r="90" class="glow-cyan"/>
+  <circle cx="820" cy="210" r="110" class="glow-purple"/>
+  <circle cx="500" cy="30" r="75" class="glow-pink"/>
+
+  <!-- Card Outer Border -->
+  <rect x="1" y="1" width="898" height="258" rx="15" fill="none" stroke="url(#borderGradient)" stroke-width="1.5"/>
+
+  <!-- Corner Terminal Bracket Deco -->
+  <path d="M 24 45 L 24 24 L 45 24" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 876 45 L 876 24 L 855 24" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 24 215 L 24 236 L 45 236" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 876 215 L 876 236 L 855 236" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Terminal Status Header -->
+  <g transform="translate(48, 38)">
+    <circle cx="0" cy="0" r="5" fill="#ef4444" opacity="0.8"/>
+    <circle cx="16" cy="0" r="5" fill="#f59e0b" opacity="0.8"/>
+    <circle cx="32" cy="0" r="5" fill="#10b981" opacity="0.8"/>
+    <text x="56" y="4" fill="#64748b" class="mono" font-size="12" font-weight="500">sbarathraj://developer-profile [main]</text>
+  </g>
+
+  <!-- Live Status Badge (Top Right) -->
+  <g transform="translate(620, 38)">
+    <rect x="-10" y="-14" width="230" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <circle cx="2" cy="-1" r="4.5" fill="#22c55e" class="status-dot"/>
+    <text x="14" y="3" fill="#cbd5e1" class="mono" font-size="11" font-weight="600">OPEN TO COLLABORATION</text>
+  </g>
+
+  <!-- Main Name Title -->
+  <text x="48" y="116" fill="url(#nameGradient)" class="sans" font-size="46" font-weight="900" letter-spacing="-0.8">BARATHRAJ S</text>
+
+  <!-- Professional Subtitle -->
+  <text x="50" y="152" fill="#94a3b8" class="sans" font-size="17" font-weight="600" letter-spacing="0.2">
+    Software Developer @ <tspan fill="#38bdf8" font-weight="700">KUWY TECHNOLOGY</tspan>
+    <tspan fill="#475569"> • </tspan>
+    <tspan fill="#cbd5e1">Microservices &amp; Cloud Architect</tspan>
+  </text>
+
+  <!-- Skill / Domain Pill Tags -->
+  <g transform="translate(48, 182)">
+    <!-- Pill 1: Spring Boot & Microservices -->
+    <rect x="0" y="0" width="180" height="32" rx="8" fill="#1e293b" fill-opacity="0.8" stroke="#38bdf8" stroke-width="1"/>
+    <text x="12" y="20" fill="#38bdf8" class="mono" font-size="12" font-weight="600">⚡ Spring Boot &amp; APIs</text>
+
+    <!-- Pill 2: Distributed Systems -->
+    <rect x="192" y="0" width="180" height="32" rx="8" fill="#1e293b" fill-opacity="0.8" stroke="#818cf8" stroke-width="1"/>
+    <text x="204" y="20" fill="#a5b4fc" class="mono" font-size="12" font-weight="600">🚀 Microservices Mesh</text>
+
+    <!-- Pill 3: Full-Stack React / Angular -->
+    <rect x="384" y="0" width="165" height="32" rx="8" fill="#1e293b" fill-opacity="0.8" stroke="#c084fc" stroke-width="1"/>
+    <text x="396" y="20" fill="#d8b4fe" class="mono" font-size="12" font-weight="600">⚛️ React &amp; Angular</text>
+
+    <!-- Pill 4: Cloud & Resilience -->
+    <rect x="561" y="0" width="145" height="32" rx="8" fill="#1e293b" fill-opacity="0.8" stroke="#34d399" stroke-width="1"/>
+    <text x="573" y="20" fill="#6ee7b7" class="mono" font-size="12" font-weight="600">☁️ Cloud &amp; DevOps</text>
+
+    <!-- Pill 5: AI Integration -->
+    <rect x="718" y="0" width="134" height="32" rx="8" fill="#1e293b" fill-opacity="0.8" stroke="#f472b6" stroke-width="1"/>
+    <text x="730" y="20" fill="#f9a8d4" class="mono" font-size="12" font-weight="600">🤖 AI Pipelines</text>
+  </g>
+</svg>

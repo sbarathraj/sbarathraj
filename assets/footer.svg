@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 80" width="100%" height="80">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1322"/>
+    </linearGradient>
+    <linearGradient id="footerLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#c084fc" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="80" rx="12" fill="url(#footerBg)"/>
+  <rect x="0" y="0" width="900" height="2" fill="url(#footerLine)"/>
+
+  <g transform="translate(450, 42)" text-anchor="middle">
+    <text y="-5" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">
+      Engineered with passion &amp; precision by <tspan fill="#38bdf8" font-weight="700">Barathraj S</tspan> • Focused on High Scalability &amp; Clean Code
+    </text>
+    <text y="16" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">
+      &lt;/&gt; Continuously building, testing, and shipping impactful software
+    </text>
+  </g>
+</svg>

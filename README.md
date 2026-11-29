@@ -1,15 +1,20 @@
 <div align="center">
-  <!-- Dynamic Animated Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Barathraj%20S&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Microservices%20%26%20Cloud%20Architect&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Header Banner" />
 
-  <!-- Animated Typing SVG -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Developer+@+KUWY+Technology;Microservices+Architecture+%26+Cloud+Solutions;Full-Stack+Web+%26+Mobile+Engineering;AI+Integration+%26+Distributed+Systems;Passionate+Problem+Solver+%7C+Continuous+Learner" alt="Typing SVG" />
+  <!-- Bespoke Ultra-Professional Header Banner -->
+  <a href="https://github.com/sbarathraj">
+    <img src="assets/header.svg" width="100%" alt="Barathraj S - Software Developer & Cloud Architect" />
   </a>
 
   <br />
 
-  <!-- Quick Social & Portfolio Badges -->
+  <!-- Animated Live Typing Terminal -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Developer+@+KUWY+Technology;Microservices+Architecture+%26+Cloud+Solutions;High-Performance+Distributed+Systems;Full-Stack+Web+%26+Mobile+Engineering;AI+Integration+%26+Continuous+Innovation" alt="Typing SVG" />
+  </a>
+
+  <br /><br />
+
+  <!-- Interactive Social & Portfolio Hub -->
   <p align="center">
     <a href="https://barathraj.web.app/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
@@ -27,30 +32,31 @@
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>
+
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Engineering Profile
 
 ```yaml
 Name: Barathraj S
 Role: Software Developer
-Company: KUWY Technology Service Private Limited
-Education: B.Tech in Information Technology — Sri Manakula Vinayagar Engineering College
-Location: India
-Focus: Microservices, Cloud Resilience, AI Integration, Full-Stack Architecture
-Fun Fact: Developed a real-time Bus Transit Tracking App during my college days! 🚌
+Organization: KUWY Technology Service Private Limited
+Alma Mater: Sri Manakula Vinayagar Engineering College (B.Tech IT)
+Domain Focus: Microservices, Distributed Caching, Cloud Reliability, AI Systems
+Fun Fact: Engineered a real-time Campus Bus Navigation App during college days! 🚌
 ```
 
-- 🔭 **Current Work:** Crafting high-performance microservices and cloud backends at [**KUWY Technology Service**](https://www.kuwy.in/).
-- ⚡ **Performance Optimization:** Successfully optimized mission-critical response times by **30%** using Redis multi-tier caching and distributed fault tolerance (circuit breakers, retry policies).
-- 🌱 **Learning & Exploring:** LLM-powered applications, voice-interactive AI pipelines, and event-driven distributed architectures.
-- 💼 **Check out my live portfolio:** [**barathraj.web.app**](https://barathraj.web.app/)
+- 🔭 **Enterprise Engineering:** Architecting scalable, fault-tolerant backend microservices and high-throughput REST APIs at [**KUWY Technology Service**](https://www.kuwy.in/).
+- ⚡ **Performance & Optimization:** Decreased system response latency by **30%** via multi-tier caching architectures (Redis), query optimization, and resilient connection pooling.
+- 🛡️ **Fault Tolerance & Resilience:** Implemented production-grade circuit breakers, automated retry policies, and telemetry instrumentation.
+- 🤖 **AI & Emerging Tech:** Actively integrating LLM APIs and real-time voice speech pipelines into production-ready web workflows.
+- 🌐 **Interactive Portfolio:** Explore projects, demos, and deep dives at [**barathraj.web.app**](https://barathraj.web.app/).
 
 ---
 
-### 🛠️ Tech Stack & Tooling
+### 🛠️ Core Competencies & Tech Stack
 
 <div align="center">
 
@@ -69,10 +75,10 @@ Fun Fact: Developed a real-time Bus Transit Tracking App during my college days!
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Microservices" />
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/RESTful_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
 </p>
 
-#### 🎨 Frontend & Mobile
+#### 🎨 Frontend & Mobile Engineering
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
@@ -81,7 +87,7 @@ Fun Fact: Developed a real-time Bus Transit Tracking App during my college days!
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
-#### 🗄️ Databases & Cloud
+#### 🗄️ Databases & Cloud Infrastructure
 <p align="center">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -90,7 +96,7 @@ Fun Fact: Developed a real-time Bus Transit Tracking App during my college days!
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" />
 </p>
 
-#### 🔧 Tools, CI/CD & IDEs
+#### 🔧 Developer Tooling & DevOps
 <p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
@@ -108,24 +114,24 @@ Fun Fact: Developed a real-time Bus Transit Tracking App during my college days!
 ### 💼 Professional Experience
 
 #### **Software Developer** • [KUWY TECHNOLOGY SERVICE PRIVATE LIMITED](https://www.kuwy.in/)
-- **Microservices Architecture:** Designed and implemented resilient, fault-tolerant backend services leveraging Spring Boot and RESTful principles.
-- **Performance Optimization:** Boosted response speed by **30%** by architecting multi-level caching strategies, optimizing database indices, and preventing N+1 queries.
-- **System Resilience:** Implemented production-grade circuit breakers, bulkhead isolation, and retry policies to guarantee high service uptime during traffic spikes.
-- **Full-Stack Execution:** Developed secure API integrations, authentication pipelines, and dynamic frontend management interfaces using React and Angular.
+- **Microservices Architecture:** Engineered robust, independently scalable microservices utilizing Spring Boot, managing secure transactional boundaries.
+- **Latency & Performance Optimization:** Architected Redis caching layers and eliminated bottleneck queries, delivering an overall **30% performance boost**.
+- **Distributed Resilience:** Built circuit breakers, bulkhead isolation, and exponential backoff retry mechanisms to withstand high concurrency and external API downtime.
+- **Full-Stack Delivery:** Developed responsive dashboards in React and Angular backed by authenticated JWT security protocols.
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Highlighted Projects
 
-| Project | Highlights & Tech Stack |
+| Project | Highlights & Capabilities |
 | :--- | :--- |
-| 🤖 **BarathAI Chat Platform** | Real-time AI chat solution with OpenAI GPT-4 integration, WebSockets, JWT authentication, and prompt management. |
-| 🎙️ **AI English Tutor** | Voice-enabled interactive language learning application featuring automated speech recognition, pronunciation scoring, and real-time feedback. |
-| 🚌 **College Bus Transit Tracking** | Campus bus transit tracking application built to provide real-time routes, schedules, and fleet notifications for students and faculty. |
+| 🤖 **BarathAI Chat Platform** | Real-time conversational AI system integrating OpenAI GPT-4, WebSockets for bi-directional streaming, and secure JWT auth. |
+| 🎙️ **AI English Tutor** | Interactive speech-recognition platform with voice analytics, pronunciation assessment, and personalized learning progress. |
+| 🚌 **College Bus Transit Tracking** | Campus fleet monitoring application providing real-time bus locations, schedule alerts, and route maps for daily commuters. |
 
 ---
 
-### 🐍 Contribution Activity (Automated Daily)
+### 🐍 Real-Time Contribution Activity (Automated Daily)
 
 <div align="center">
   <picture>
@@ -137,7 +143,7 @@ Fun Fact: Developed a real-time Bus Transit Tracking App during my college days!
 
 ---
 
-### 📊 GitHub & Problem Solving Analytics
+### 📊 Live Analytics & Problem Solving Metrics
 
 <div align="center">
   <table border="0">
@@ -160,16 +166,10 @@ Fun Fact: Developed a real-time Bus Transit Tracking App during my college days!
       </td>
     </tr>
   </table>
-
-  <br />
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sbarathraj&theme=github-compact&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=100&section=footer" width="100%" alt="Footer Banner" />
-
-  <sub>Crafted with passion & precision by <b>Barathraj S</b> • Let's build something remarkable together!</sub>
+  <img src="assets/footer.svg" width="100%" alt="Footer Banner" />
 </div>
